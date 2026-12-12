@@ -1,29 +1,28 @@
 class Hardcalc < Formula
   desc "Universal terminal spreadsheet: vectors, matrices, tensors, typed cells and layers, stored as readable Markdown"
   homepage "https://hardcalc.org"
-  version "0.2.9"
+  version "0.2.10"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/hardcalc/hardcalc/releases/download/v0.2.9/hardcalc-aarch64-apple-darwin.tar.xz"
-      sha256 "9b9f1e1d4fb50b730a36e570e3207c7618785261c8303621b091ee75a3cf9db9"
+      url "https://github.com/hardcalc/hardcalc/releases/download/v0.2.10/hardcalc-aarch64-apple-darwin.tar.xz"
+      sha256 "29dde88a53a7edf40123b310c02a829e3574d7a3ee788b377ba945c1cfd9605c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hardcalc/hardcalc/releases/download/v0.2.9/hardcalc-x86_64-apple-darwin.tar.xz"
-      sha256 "8b5d421dc52d8b128d83e66934029986e09a39327b6b2436d9c2712868d91f72"
+      url "https://github.com/hardcalc/hardcalc/releases/download/v0.2.10/hardcalc-x86_64-apple-darwin.tar.xz"
+      sha256 "2431c9d7fa94863a24a23f2e1e1fe10b2a5d6e5483d6048d435a1bd5ebe28c88"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/hardcalc/hardcalc/releases/download/v0.2.9/hardcalc-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "f895fd0c71119bf914f5a7232b327ad7f327d030f0216e88c782b28cf3d58eba"
+      url "https://github.com/hardcalc/hardcalc/releases/download/v0.2.10/hardcalc-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "7d7b09d216e8692902225c85538a7d04dab340b5e8e0e81dede6c17cd35bc26b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hardcalc/hardcalc/releases/download/v0.2.9/hardcalc-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "ca83b2e620350715881f32b14474b71762415822e168e1096a000268ac122010"
+      url "https://github.com/hardcalc/hardcalc/releases/download/v0.2.10/hardcalc-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "e58861c0cdb4d730e98d0697473c36b056942dfac614b997f5fd920ab5ff2891"
     end
   end
   license "MIT"
-  depends_on "typst"
 
   BINARY_ALIASES = {
     "aarch64-apple-darwin":      {},
