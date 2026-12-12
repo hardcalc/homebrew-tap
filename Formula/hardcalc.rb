@@ -1,25 +1,25 @@
 class Hardcalc < Formula
   desc "Universal terminal spreadsheet: vectors, matrices, tensors, typed cells and layers, stored as readable Markdown"
   homepage "https://hardcalc.org"
-  version "0.2.8"
+  version "0.2.9"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/hardcalc/hardcalc/releases/download/v0.2.8/hardcalc-aarch64-apple-darwin.tar.xz"
-      sha256 "9768f32467599fa404db7daa9b6a1da20f1f70570137c0cb2da676b8e56ebdb0"
+      url "https://github.com/hardcalc/hardcalc/releases/download/v0.2.9/hardcalc-aarch64-apple-darwin.tar.xz"
+      sha256 "9b9f1e1d4fb50b730a36e570e3207c7618785261c8303621b091ee75a3cf9db9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hardcalc/hardcalc/releases/download/v0.2.8/hardcalc-x86_64-apple-darwin.tar.xz"
-      sha256 "fa0c7b1004e6fdc423ef827a99d4506be4293b80cbf4f6496c298c5863db5db6"
+      url "https://github.com/hardcalc/hardcalc/releases/download/v0.2.9/hardcalc-x86_64-apple-darwin.tar.xz"
+      sha256 "8b5d421dc52d8b128d83e66934029986e09a39327b6b2436d9c2712868d91f72"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/hardcalc/hardcalc/releases/download/v0.2.8/hardcalc-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "0cd7fe36541918153e3495c7fbfda28fb2198a0b1f5b1a73c5709f90bfd76eee"
+      url "https://github.com/hardcalc/hardcalc/releases/download/v0.2.9/hardcalc-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "f895fd0c71119bf914f5a7232b327ad7f327d030f0216e88c782b28cf3d58eba"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hardcalc/hardcalc/releases/download/v0.2.8/hardcalc-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "fc274fd114ea297e0016869d8f63531811dfd7d4c8159c83ec5ca8e8df7babd6"
+      url "https://github.com/hardcalc/hardcalc/releases/download/v0.2.9/hardcalc-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "ca83b2e620350715881f32b14474b71762415822e168e1096a000268ac122010"
     end
   end
   license "MIT"
